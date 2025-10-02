@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //100 хүртэл санамсаргүй тоо авна.
+      //   randomToo=60 47 Дөхөж байна. Бага байна 67 Дөхөж байна. Их байа.
+      // 150 1-ээс 100 хооронд тоо оруулна уу.
+      // Та үсэг биш тоо оруул
+      let randomToo = Math.floor(Math.random() * 100) + 1;
+      let too;
+      while (true) {
+        too = prompt("Та 1-ээс 100 хооронд таах тоогоо оруулна уу...");
+      let OruulahToo = parseInt(too);
+      if (OruulahToo.toString()!== too){
+        alert("Та үсэг биш тоо оруулна уу.");
+      }
+      
+        if (OruulahToo <1 || OruulahToo>100) {
+        alert("Та 1-100 хооронд тоо оруулна уу.");
+      }
+        if (OruulahToo === randomToo) {
+          alert("Та яг зөв таалаа: " + randomToo);
+          break;
+        }
+      
+    let ZuruuteiToo = Math.abs(randomToo - OruulahToo);
+    if (OruulahToo < randomToo) {
+      if (ZuruuteiToo <= 10) {
+        alert("Дөхөж байна. Арай бага байна.");
+      } else {
+        alert("Таны оруулсан тоо бага байна");
+      }
+    } else {
+      if (ZuruuteiToo <= 10) {
+        alert("Дөхөж байна. Арай их байна.");
+      } else {
+        alert("Таны оруулсан утга их байна");
+      }
+    }
+  }
+    </script>
+  </body>
+</html>
